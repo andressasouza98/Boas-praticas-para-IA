@@ -1,0 +1,15 @@
+# Ignorar dependências instaladas
+node_modules/
+
+# Arquivos de log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Diretorios do sistema
+.DS_Store
+Thumbs.db
+
+# Node runtime
+npm-debug.log
+.env
